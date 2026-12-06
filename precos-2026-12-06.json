@@ -1,0 +1,942 @@
+{
+  "date": "2026-12-06",
+  "currency": "MZN",
+  "method": {
+    "reference": "https://www.tecnicapc.co.mz/categoria-produto/software/",
+    "officeFactor": 4.941954022988506,
+    "windowsFactor": 8.878504672897197,
+    "subscriptions": "Subscrições e Office Home Retail: preço anterior x 1,20, arredondado para cima a 100 MT",
+    "proportional": "Preço anterior x factor de referência, arredondado para cima a 100 MT. Outras categorias usam factor Office como estimativa comercial.",
+    "antivirus": "Valores comerciais estimados; prazo e dispositivos a confirmar",
+    "localComparability": "Referências por designação. Canal, plano e direitos de licença devem ser confirmados."
+  },
+  "products": [
+    {
+      "id": 0,
+      "category": "office",
+      "name": "Microsoft 365 Personal · 1 ano",
+      "platform": "Windows, macOS",
+      "previous": 7670,
+      "price": 9300,
+      "basis": "Estimativa de subscrição"
+    },
+    {
+      "id": 1,
+      "category": "office",
+      "name": "Microsoft 365 Family · 1 ano",
+      "platform": "Windows, macOS",
+      "previous": 10760,
+      "price": 13000,
+      "basis": "Estimativa de subscrição"
+    },
+    {
+      "id": 2,
+      "category": "office",
+      "name": "Microsoft 365 Family · 6 meses",
+      "platform": "Windows, macOS",
+      "previous": 4283,
+      "price": 5200,
+      "basis": "Estimativa de subscrição"
+    },
+    {
+      "id": 3,
+      "category": "office",
+      "name": "Microsoft Office 365 ProPlus",
+      "platform": "Windows, macOS",
+      "previous": 1490,
+      "price": 1800,
+      "basis": "Estimativa de subscrição"
+    },
+    {
+      "id": 4,
+      "category": "office",
+      "name": "Office 2024 Home",
+      "platform": "Windows, macOS",
+      "previous": 11300,
+      "price": 13600,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 5,
+      "category": "office",
+      "name": "Office 2024 Home & Business",
+      "platform": "Windows",
+      "previous": 1800,
+      "price": 2200,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 6,
+      "category": "office",
+      "name": "Office 2024 Home & Business",
+      "platform": "Windows, macOS",
+      "previous": 23900,
+      "price": 28700,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 7,
+      "category": "office",
+      "name": "Office LTSC 2024 Standard",
+      "platform": "Windows",
+      "previous": 1720,
+      "price": 8600,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 8,
+      "category": "office",
+      "name": "Office LTSC 2024 Professional Plus",
+      "platform": "Windows",
+      "previous": 1740,
+      "price": 8599,
+      "basis": "Referência local"
+    },
+    {
+      "id": 9,
+      "category": "office",
+      "name": "Office 2021 Home & Student",
+      "platform": "Windows",
+      "previous": 10190,
+      "price": 12300,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 10,
+      "category": "office",
+      "name": "Office 2021 Home & Business",
+      "platform": "macOS",
+      "previous": 7990,
+      "price": 9600,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 11,
+      "category": "office",
+      "name": "Office 2021 Professional Plus",
+      "platform": "Windows",
+      "previous": 1670,
+      "price": 5999,
+      "basis": "Referência local"
+    },
+    {
+      "id": 12,
+      "category": "office",
+      "name": "Office LTSC 2021 Standard",
+      "platform": "Windows",
+      "previous": 1620,
+      "price": 5900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 13,
+      "category": "office",
+      "name": "Office LTSC 2021 Professional Plus",
+      "platform": "Windows",
+      "previous": 1640,
+      "price": 5900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 14,
+      "category": "office",
+      "name": "Office 2019 Home & Student",
+      "platform": "Windows",
+      "previous": 2000,
+      "price": 2400,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 15,
+      "category": "office",
+      "name": "Office 2019 Home & Business",
+      "platform": "Windows",
+      "previous": 2000,
+      "price": 2400,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 16,
+      "category": "office",
+      "name": "Office 2019 Home & Business",
+      "platform": "macOS",
+      "previous": 2500,
+      "price": 3000,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 17,
+      "category": "office",
+      "name": "Office 2019 Standard",
+      "platform": "Windows",
+      "previous": 1300,
+      "price": 4700,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 18,
+      "category": "office",
+      "name": "Office 2019 Professional Plus",
+      "platform": "Windows",
+      "previous": 1600,
+      "price": 5800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 19,
+      "category": "office",
+      "name": "Office 2016 Home & Student",
+      "platform": "Windows",
+      "previous": 1800,
+      "price": 2200,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 20,
+      "category": "office",
+      "name": "Office 2016 Home & Business",
+      "platform": "macOS",
+      "previous": 2200,
+      "price": 2700,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 21,
+      "category": "office",
+      "name": "Office 2016 Standard",
+      "platform": "Windows",
+      "previous": 1270,
+      "price": 4600,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 22,
+      "category": "office",
+      "name": "Office 2016 Professional Plus",
+      "platform": "Windows",
+      "previous": 1500,
+      "price": 5400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 23,
+      "category": "office",
+      "name": "Office 2013 Home & Business",
+      "platform": "Windows",
+      "previous": 1490,
+      "price": 1800,
+      "basis": "Estimativa Retail"
+    },
+    {
+      "id": 24,
+      "category": "office",
+      "name": "Office 2013 Standard",
+      "platform": "Windows",
+      "previous": 1100,
+      "price": 4000,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 25,
+      "category": "office",
+      "name": "Office 2013 Professional Plus",
+      "platform": "Windows",
+      "previous": 1140,
+      "price": 4100,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 26,
+      "category": "office",
+      "name": "Office 2010 Standard",
+      "platform": "Windows",
+      "previous": 990,
+      "price": 3600,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 27,
+      "category": "office",
+      "name": "Office 2010 Professional Plus",
+      "platform": "Windows",
+      "previous": 1020,
+      "price": 3700,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 28,
+      "category": "office",
+      "name": "Office 2007 Professional Plus",
+      "platform": "Windows",
+      "previous": 1190,
+      "price": 4300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 29,
+      "category": "windows",
+      "name": "Windows 11 Pro",
+      "platform": "Windows",
+      "previous": 1070,
+      "price": 9500,
+      "basis": "Referência local"
+    },
+    {
+      "id": 30,
+      "category": "windows",
+      "name": "Windows 11 Home",
+      "platform": "Windows",
+      "previous": 1170,
+      "price": 10400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 31,
+      "category": "windows",
+      "name": "Windows 11 Enterprise LTSC 2024",
+      "platform": "Windows",
+      "previous": 1700,
+      "price": 15100,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 32,
+      "category": "windows",
+      "name": "Windows 11 IoT Enterprise LTSC 2024",
+      "platform": "Windows",
+      "previous": 1700,
+      "price": 15100,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 33,
+      "category": "windows",
+      "name": "Windows 11 Enterprise",
+      "platform": "Windows",
+      "previous": 1270,
+      "price": 11300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 34,
+      "category": "windows",
+      "name": "Windows 11 IoT Enterprise",
+      "platform": "Windows",
+      "previous": 2220,
+      "price": 19800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 35,
+      "category": "windows",
+      "name": "Windows 11 Pro for WorkStations",
+      "platform": "Windows",
+      "previous": 1400,
+      "price": 12500,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 36,
+      "category": "windows",
+      "name": "Windows 11 Education",
+      "platform": "Windows",
+      "previous": 1090,
+      "price": 9700,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 37,
+      "category": "windows",
+      "name": "Windows 10 Pro",
+      "platform": "Windows",
+      "previous": 1070,
+      "price": 9500,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 38,
+      "category": "windows",
+      "name": "Windows 10 Home",
+      "platform": "Windows",
+      "previous": 940,
+      "price": 8400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 39,
+      "category": "windows",
+      "name": "Windows 10 Enterprise LTSC 2021",
+      "platform": "Windows",
+      "previous": 1370,
+      "price": 12200,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 40,
+      "category": "windows",
+      "name": "Windows 10 IoT Enterprise LTSC 2021",
+      "platform": "Windows",
+      "previous": 2040,
+      "price": 18200,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 41,
+      "category": "windows",
+      "name": "Windows 10 Enterprise LTSC 2019",
+      "platform": "Windows",
+      "previous": 1300,
+      "price": 11600,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 42,
+      "category": "windows",
+      "name": "Windows 10 Enterprise LTSB 2016",
+      "platform": "Windows",
+      "previous": 1270,
+      "price": 11300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 43,
+      "category": "windows",
+      "name": "Windows 10 Enterprise",
+      "platform": "Windows",
+      "previous": 1270,
+      "price": 11300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 44,
+      "category": "windows",
+      "name": "Windows 10 Education",
+      "platform": "Windows",
+      "previous": 1090,
+      "price": 9700,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 45,
+      "category": "server",
+      "name": "Windows Server 2025 Standard",
+      "platform": "Windows Server",
+      "previous": 2000,
+      "price": 9900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 46,
+      "category": "server",
+      "name": "Windows Server 2025 Datacenter",
+      "platform": "Windows Server",
+      "previous": 2019,
+      "price": 10000,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 47,
+      "category": "server",
+      "name": "Windows Server 2022 Standard",
+      "platform": "Windows Server",
+      "previous": 1970,
+      "price": 9800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 48,
+      "category": "server",
+      "name": "Windows Server 2022 Datacenter",
+      "platform": "Windows Server",
+      "previous": 1970,
+      "price": 9800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 49,
+      "category": "server",
+      "name": "Windows Server 2019 Standard",
+      "platform": "Windows Server",
+      "previous": 1870,
+      "price": 9300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 50,
+      "category": "server",
+      "name": "Windows Server 2019 Datacenter",
+      "platform": "Windows Server",
+      "previous": 1770,
+      "price": 8800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 51,
+      "category": "server",
+      "name": "Windows Server 2019 Essentials",
+      "platform": "Windows Server",
+      "previous": 2650,
+      "price": 13100,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 52,
+      "category": "server",
+      "name": "Windows Server 2016 Standard",
+      "platform": "Windows Server",
+      "previous": 1770,
+      "price": 8800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 53,
+      "category": "server",
+      "name": "Windows Server 2016 Datacenter",
+      "platform": "Windows Server",
+      "previous": 1740,
+      "price": 8600,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 54,
+      "category": "productivity",
+      "name": "Microsoft Visio Professional 2024",
+      "platform": "Windows",
+      "previous": 5600,
+      "price": 27700,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 55,
+      "category": "productivity",
+      "name": "Microsoft Visio Standard 2024",
+      "platform": "Windows",
+      "previous": 3900,
+      "price": 19300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 56,
+      "category": "productivity",
+      "name": "Microsoft Visio Professional 2021",
+      "platform": "Windows",
+      "previous": 1870,
+      "price": 9300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 57,
+      "category": "productivity",
+      "name": "Microsoft Visio Standard 2021",
+      "platform": "Windows",
+      "previous": 1800,
+      "price": 8900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 58,
+      "category": "productivity",
+      "name": "Microsoft Visio Professional 2019",
+      "platform": "Windows",
+      "previous": 1690,
+      "price": 8400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 59,
+      "category": "productivity",
+      "name": "Microsoft Visio 2019 Standard",
+      "platform": "Windows",
+      "previous": 1680,
+      "price": 8400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 60,
+      "category": "productivity",
+      "name": "Microsoft Visio Professional 2016",
+      "platform": "Windows",
+      "previous": 1200,
+      "price": 6000,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 61,
+      "category": "productivity",
+      "name": "Microsoft Visio Professional 2013",
+      "platform": "Windows",
+      "previous": 1500,
+      "price": 7500,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 62,
+      "category": "productivity",
+      "name": "Microsoft Visio Professional 2010",
+      "platform": "Windows",
+      "previous": 990,
+      "price": 4900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 63,
+      "category": "productivity",
+      "name": "Microsoft Visio Professional 2007",
+      "platform": "Windows",
+      "previous": 1190,
+      "price": 5900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 64,
+      "category": "productivity",
+      "name": "Microsoft Project Professional 2024",
+      "platform": "Windows",
+      "previous": 5600,
+      "price": 27700,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 65,
+      "category": "productivity",
+      "name": "Microsoft Project Standard 2024",
+      "platform": "Windows",
+      "previous": 3900,
+      "price": 19300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 66,
+      "category": "productivity",
+      "name": "Microsoft Project Professional 2021",
+      "platform": "Windows",
+      "previous": 1870,
+      "price": 9300,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 67,
+      "category": "productivity",
+      "name": "Microsoft Project Standard 2021",
+      "platform": "Windows",
+      "previous": 1800,
+      "price": 8900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 68,
+      "category": "productivity",
+      "name": "Microsoft Project Professional 2019",
+      "platform": "Windows",
+      "previous": 1690,
+      "price": 8400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 69,
+      "category": "productivity",
+      "name": "Microsoft Project Standard 2019",
+      "platform": "Windows",
+      "previous": 1680,
+      "price": 8400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 70,
+      "category": "server",
+      "name": "Windows Server 2025 RDS User CAL (50 Users)",
+      "platform": "Windows Server",
+      "previous": 3100,
+      "price": 15400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 71,
+      "category": "server",
+      "name": "Windows Server 2025 RDS Device CAL (50 Devices)",
+      "platform": "Windows Server",
+      "previous": 3100,
+      "price": 15400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 72,
+      "category": "server",
+      "name": "Windows Server 2022 RDS User CAL (50 Users)",
+      "platform": "Windows Server",
+      "previous": 2800,
+      "price": 13900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 73,
+      "category": "server",
+      "name": "Windows Server 2022 RDS Device CAL (50 Devices)",
+      "platform": "Windows Server",
+      "previous": 2800,
+      "price": 13900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 74,
+      "category": "server",
+      "name": "Windows Server 2019 RDS User CAL (50 Users)",
+      "platform": "Windows Server",
+      "previous": 2500,
+      "price": 12400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 75,
+      "category": "server",
+      "name": "Windows Server 2019 RDS Device CAL (50 Devices)",
+      "platform": "Windows Server",
+      "previous": 2500,
+      "price": 12400,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 76,
+      "category": "database",
+      "name": "Microsoft SQL Server 2025 Enterprise",
+      "platform": "Windows",
+      "previous": 18900,
+      "price": 93500,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 77,
+      "category": "database",
+      "name": "Microsoft SQL Server 2025 Standard",
+      "platform": "Windows",
+      "previous": 9900,
+      "price": 49000,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 78,
+      "category": "database",
+      "name": "Microsoft SQL Server 2022 Enterprise",
+      "platform": "Windows",
+      "previous": 12900,
+      "price": 63800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 79,
+      "category": "database",
+      "name": "Microsoft SQL Server 2022 Standard",
+      "platform": "Windows",
+      "previous": 5900,
+      "price": 29200,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 80,
+      "category": "database",
+      "name": "Microsoft SQL Server 2019 Enterprise",
+      "platform": "Windows",
+      "previous": 9400,
+      "price": 46500,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 81,
+      "category": "database",
+      "name": "Microsoft SQL Server 2019 Standard",
+      "platform": "Windows",
+      "previous": 3270,
+      "price": 16200,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 82,
+      "category": "database",
+      "name": "Microsoft SQL Server 2017 Standard",
+      "platform": "Windows",
+      "previous": 3140,
+      "price": 15600,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 83,
+      "category": "database",
+      "name": "Microsoft SQL Server 2016 Standard",
+      "platform": "Windows",
+      "previous": 3040,
+      "price": 15100,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 84,
+      "category": "development",
+      "name": "Visual Studio Enterprise 2026",
+      "platform": "Windows",
+      "previous": 3130,
+      "price": 15500,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 85,
+      "category": "development",
+      "name": "Visual Studio Professional 2026",
+      "platform": "Windows",
+      "previous": 3010,
+      "price": 14900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 86,
+      "category": "development",
+      "name": "Visual Studio Enterprise 2022",
+      "platform": "Windows",
+      "previous": 2790,
+      "price": 13800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 87,
+      "category": "development",
+      "name": "Visual Studio Professional 2022",
+      "platform": "Windows",
+      "previous": 2590,
+      "price": 12800,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 88,
+      "category": "development",
+      "name": "Visual Studio Enterprise 2019",
+      "platform": "Windows",
+      "previous": 1940,
+      "price": 9600,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 89,
+      "category": "development",
+      "name": "Visual Studio Professional 2019",
+      "platform": "Windows",
+      "previous": 1040,
+      "price": 5200,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 90,
+      "category": "development",
+      "name": "Visual Studio Enterprise 2017",
+      "platform": "Windows",
+      "previous": 840,
+      "price": 4200,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 91,
+      "category": "development",
+      "name": "Visual Studio Professional 2017",
+      "platform": "Windows",
+      "previous": 790,
+      "price": 4000,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 92,
+      "category": "design",
+      "name": "CorelDRAW Technical Suite 2025",
+      "platform": "Windows",
+      "previous": 4580,
+      "price": 22700,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 93,
+      "category": "design",
+      "name": "CorelDRAW Technical Suite 2024",
+      "platform": "Windows",
+      "previous": 4340,
+      "price": 21500,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 94,
+      "category": "design",
+      "name": "CorelDRAW Technical Suite 2023",
+      "platform": "Windows",
+      "previous": 4160,
+      "price": 20600,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 95,
+      "category": "design",
+      "name": "CorelDRAW Graphics Suite 2022 Mac",
+      "platform": "macOS",
+      "previous": 3980,
+      "price": 19700,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 96,
+      "category": "design",
+      "name": "CorelDRAW 2021 Standard",
+      "platform": "Windows",
+      "previous": 3610,
+      "price": 17900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 97,
+      "category": "design",
+      "name": "CorelDRAW Technical Suite 2020",
+      "platform": "Windows",
+      "previous": 3250,
+      "price": 16100,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 98,
+      "category": "design",
+      "name": "CorelDRAW Graphics Suite 2019 Mac",
+      "platform": "macOS",
+      "previous": 2400,
+      "price": 11900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 99,
+      "category": "design",
+      "name": "CorelDRAW Technical Suite 2019",
+      "platform": "Windows",
+      "previous": 2400,
+      "price": 11900,
+      "basis": "Estimativa proporcional"
+    },
+    {
+      "id": 100,
+      "category": "security",
+      "name": "Bitdefender Total Security",
+      "platform": "Windows, macOS, Android, iOS",
+      "previous": null,
+      "price": 3500,
+      "basis": "Estimativa comercial"
+    },
+    {
+      "id": 101,
+      "category": "security",
+      "name": "Norton 360 Deluxe",
+      "platform": "Windows, macOS, Android, iOS",
+      "previous": null,
+      "price": 4500,
+      "basis": "Estimativa comercial"
+    },
+    {
+      "id": 102,
+      "category": "security",
+      "name": "Norton AntiVirus Plus",
+      "platform": "Windows, macOS",
+      "previous": null,
+      "price": 3000,
+      "basis": "Estimativa comercial"
+    }
+  ]
+}
